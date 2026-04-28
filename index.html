@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="Khang's portfolio website"
+		/>
+		<title>Khang Nguyen | Portfolio</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="index.css" />
+	</head>
+	<body>
+		<div class="noise"></div>
+
+		<header class="topbar">
+			<a class="brand" href="#home">Khang Nguyen</a>
+			<nav class="nav" aria-label="Primary">
+				<a href="#about">About</a>
+				<a href="#work">Work</a>
+				<a href="#skills">Skills</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</header>
+
+		<main id="home">
+			<section class="hero section">
+				<p class="eyebrow">3rd-year Computer Science student at the University of Cincinnati</p>
+				<h1>
+					I build Data and AI systems that solve real-world problems.
+				</h1>
+				<p class="lede">
+					I’m a computer science student focused on data science, machine
+					learning, DevOps, and an enthusiast in hardware programming
+				</p>
+				<div class="hero-actions">
+					<a class="button button-primary" href="#work">See my experience</a>
+					<a class="button button-secondary" href="#contact">Contact me</a>
+				</div>
+				<ul class="metrics" aria-label="Highlights">
+					<li>
+						<strong>2+</strong>
+						<span>project shipped</span>
+					</li>
+					<li>
+						<strong>1 year</strong>
+						<span>building and making impact</span>
+					</li>
+				</ul>
+			</section>
+
+			<section class="section split about-section" id="about">
+				<div class="about-copy">
+					<p class="section-label">About</p>
+					<h2>I like solving practical problems where data and software meet.</h2>
+					<div class="card prose">
+						<p>
+							I enjoy building reliable backend systems, machine learning pipelines,
+							and automation that reduce manual work. I care about understanding people's
+							needs and shipping practical solutions for everyone.
+						</p>
+						<p>
+							I’m especially interested in data science, ML, DevOps, and hardware
+							programming, with a focus on solving real workflows instead of just
+							demonstrating isolated technical skills.
+						</p>
+					</div>
+				</div>
+				<div class="about-visual">
+					<div class="photo-frame portrait">
+						<div class="photo-label">
+							<span class="photo-title">Co-Op</span>
+							<span class="photo-note">J&J Medtech, Cincinnati, OH</span>
+						</div>
+						<img src="IMG_3745.JPG" />
+					</div>
+				</div>
+			</section>
+
+			<section class="section" id="work">
+				<div class="section-heading">
+					<div>
+						<p class="section-label">Selected work</p>
+						<h2>My achievements (So far)</h2>
+					</div>
+				</div>
+
+				<div class="project-grid">
+					<article class="card project-card">
+						<p class="project-kicker">Co-op experience</p>
+						<h3>Entity extraction API with LLM preprocessing</h3>
+						<p>
+							Implemented LangExtract to preprocess requests sent to an LLM,
+							deployed a ready-to-use API for extracting entities from reports,
+							and supported PDF files through OCR.
+						</p>
+						<ul class="tags">
+							<li>LangExtract</li>
+							<li>LLM APIs</li>
+							<li>OCR</li>
+						</ul>
+					</article>
+
+          <article class="card project-card">
+						<p class="project-kicker">Project</p>
+						<h3>Wordova</h3>
+						<p>
+							Lead and built an one-stop language learning module for working adults.
+              Powered by AI to weave articles in both languages and let users to learn new language in the comfort of their own.
+              Designed with the user's interest in mind 
+						</p>
+						<ul class="tags">
+							<li>Go</li>
+							<li>Docker</li>
+							<li>JavaScript</li>
+              <li>Ongoing</li>
+						</ul>
+					</article>
+
+					<article class="card project-card">
+						<p class="project-kicker">Project</p>
+						<h3>Truvox</h3>
+						<p>
+							Contributed backend work for a UC-built voice coaching app,
+							added a Python cronjob to monitor Docker services with scheduled
+							HTTP health checks, and coordinated development with a team of 8.
+						</p>
+						<ul class="tags">
+							<li>Python</li>
+							<li>Docker</li>
+							<li>TypeScript</li>
+						</ul>
+            <a
+              class="button button-secondary"
+              href="https://ceas5.uc.edu/transvoice"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View live app
+            </a>
+					</article>
+				</div>
+			</section>
+
+			<section class="section split" id="skills">
+				<div>
+					<p class="section-label">Skills</p>
+					<h2>Checkout what I have learned!</h2>
+				</div>
+				<div class="card skills-card">
+					<ul class="skills-list">
+						<li>Data science</li>
+						<li>Machine learning</li>
+						<li>Python backend development</li>
+						<li>DevOps and deployment</li>
+						<li>Docker and CI/CD</li>
+						<li>Hardware and systems programming</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="section contact" id="contact">
+				<div>
+					<p class="section-label">Contact</p>
+					<h2>Let's connect!</h2>
+				</div>
+				<div class="contact-links card">
+					<a href="mailto:you@example.com">nguyecb@mail.uc.edu</a>
+					<a href="https://github.com/nguyec-baokhang" target="_blank" rel="noreferrer">GitHub</a>
+					<a href="https://www.linkedin.com/in/cuu-bao-khang-nguyen" target="_blank" rel="noreferrer">LinkedIn</a>
+					<a href="/Nguyen_CuuBaoKhang_Summer2026.pdf">Download resume</a>
+				</div>
+			</section>
+		</main>
+	</body>
+</html>
